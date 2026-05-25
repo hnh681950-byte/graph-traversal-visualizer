@@ -1,0 +1,11 @@
+Region,Delivery_Status,Cost,Delivery_Time
+Mumbai,Delayed,5000,28
+Delhi,On Time,3200,12
+Pune,Delayed,6100,30
+Bangalore,On Time,4000,10
+Hyderabad,Delayed,7200,32
+Chennai,On Time,3500,14
+Mumbai,On Time,4500,11
+Delhi,Delayed,6800,27
+Pune,On Time,3900,13
+Bangalore,Delayed,7500,31
